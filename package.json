@@ -1,0 +1,10 @@
+{
+  "name": "neo4j-context-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "neo4j-driver": "^5.0.0",
+    "openai": "^4.0.0"
+  }
+}

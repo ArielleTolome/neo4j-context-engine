@@ -1,0 +1,23 @@
+{
+  "id": "neo4j-context-engine",
+  "kind": "context-engine",
+  "name": "Neo4j Context Engine",
+  "description": "DAG-based context management using Neo4j + Qdrant instead of local SQLite. Shared across all agents.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean" },
+      "neo4jUrl": { "type": "string" },
+      "neo4jUsername": { "type": "string" },
+      "neo4jPassword": { "type": "string" },
+      "qdrantUrl": { "type": "string" },
+      "qdrantApiKey": { "type": "string" },
+      "openaiApiKey": { "type": "string" },
+      "contextThreshold": { "type": "number", "minimum": 0, "maximum": 1 },
+      "freshTailCount": { "type": "integer", "minimum": 1 },
+      "summaryCollection": { "type": "string" }
+    }
+  }
+}
